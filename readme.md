@@ -22,8 +22,8 @@ In this project, we develop and evaluate several Deep Neural Networks (DNNs) to 
 ### Project Report
 
 - [Project Report (Google Docs)](https://docs.google.com/document/d/1c5fzfnxOP7Mudz4mc9iN2S4GtwSj6nzF/edit?usp=drive_link&ouid=109293847867718883471&rtpof=true&sd=true)
-- [Project Report (PDF)](https://docs.google.com/document/d/1c5fzfnxOP7Mudz4mc9iN2S4GtwSj6nzF/edit?usp=drive_link&ouid=109293847867718883471&rtpof=true&sd=true)
-
+- [Project Report (PDF)](https://drive.google.com/file/d/1ClaxFNHGZ3DWMCakyQqba1ETKj-uwQ5e/view?usp=drive_link)
+  
 ### Presentation Slides
 
 - [Presentation Slides](https://docs.google.com/presentation/d/1CExOESQZaGfmwV_dJkJ0-nRUb5jZS49y7Dwb9DF8qf4/edit?usp=drive_link)
@@ -40,4 +40,5 @@ In this project, we develop and evaluate several Deep Neural Networks (DNNs) to 
 ### Google Drive
 
 - [Google Drive Folder](https://drive.google.com/drive/folders/1YFavGH3q1bsO61XgggWew3k-TmVOqRTt?usp=drive_link)
+
 
